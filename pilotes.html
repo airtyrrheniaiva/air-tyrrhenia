@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pilotes | Air Tyrrhenia</title>
+  
+  
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<div id="cursor"></div><div id="cursor-ring"></div>
+<nav id="nav"><div class="nav-wrap">
+  <a href="index.html" class="nav-logo"><img src="logo.png" alt="Air Tyrrhenia" class="nav-logo-img"/><div class="nav-logo-txt"><span class="logo-air">Air</span><span class="logo-name">Tyrrhenia</span></div></a>
+  <button class="burger" id="burger"><span></span><span></span><span></span></button>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="index.html">Accueil</a></li><li><a href="destinations.html">Destinations</a></li><li><a href="compagnie.html">La Compagnie</a></li><li><a href="organigramme.html">Staff</a></li><li><a href="pilotes.html" class="active">Pilotes</a></li><li><a href="reglement.html">Règlement</a></li><li><a href="gdpr.html">GDPR</a></li>
+    <li><a href="compagnie.html#inscription" class="nav-cta">Rejoindre ✈</a></li>
+  </ul>
+</div></nav>
+
+<section class="page-hero">
+  <div class="page-hero-bg" style="background-image:url('https://images.unsplash.com/photo-1540962351504-03099e0a754b?w=1920&q=80')"></div>
+  <div class="page-hero-overlay"></div>
+  <div class="page-hero-content">
+    <div class="hero-eyebrow" style="margin-bottom:1.5rem">Roster officiel</div>
+    <h1>Nos <em>Pilotes</em></h1>
+    <p>Les membres actifs d'Air Tyrrhenia aux commandes sur le réseau IVAO.</p>
+  </div>
+</section>
+
+<section class="pilots-section section">
+  <div class="pilots-inner">
+    <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1.5rem;margin-bottom:2rem" class="reveal">
+      <div>
+        <div class="section-tag">Roster officiel</div>
+        <h2 class="section-title" style="font-size:2.5rem;margin-top:.5rem">Liste des <em>membres</em></h2>
+      </div>
+      <div style="background:var(--mist);border:1px solid rgba(255,255,255,.08);border-radius:var(--r);padding:1.25rem 2rem;text-align:center">
+        <div style="font-family:'Playfair Display',serif;font-size:2.5rem;font-weight:900;background:linear-gradient(135deg,var(--gold),var(--aqua));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;line-height:1" id="pilot-count">0</div>
+        <div style="font-size:.62rem;letter-spacing:.15em;text-transform:uppercase;color:rgba(255,255,255,.35);margin-top:4px">Pilotes actifs</div>
+      </div>
+    </div>
+
+    <div style="background:linear-gradient(135deg,rgba(0,207,213,.06),rgba(0,119,182,.04));border:1px solid rgba(0,207,213,.15);border-radius:var(--r);padding:1.25rem 1.75rem;margin-bottom:2rem;display:flex;gap:1rem;align-items:flex-start" class="reveal delay-1">
+      <span style="font-size:1.25rem">🔒</span>
+      <p style="color:rgba(255,255,255,.6);font-size:.875rem;line-height:1.7;margin:0">Conformément à notre politique GDPR, seuls le nom et le VID IVAO des pilotes sont affichés publiquement, avec leur consentement explicite.</p>
+    </div>
+
+    <table class="pilots-table reveal delay-2">
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Nom / Callsign</th>
+          <th>VID IVAO</th>
+          <th>Grade</th>
+          <th>Statut</th>
+        </tr>
+      </thead>
+      <tbody id="pilots-tbody"></tbody>
+    </table>
+
+    <div style="text-align:center;margin-top:3rem" class="reveal">
+      <p style="color:rgba(255,255,255,.4);margin-bottom:1.5rem;font-size:.9rem">Votre nom n'est pas encore dans cette liste ? Rejoignez-nous !</p>
+      <a href="compagnie.html" class="btn btn-primary">Rejoindre IslandConnect ✈</a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer"><div class="footer-inner">
+  <div class="footer-top">
+    <div><div class="footer-brand"><img src="logo.png" alt="Air Tyrrhenia" class="footer-brand-img"/><div class="nav-logo-txt"><span class="logo-air">Air</span><span class="logo-name">Tyrrhenia</span></div></div><p class="footer-tagline">Compagnie Aérienne Virtuelle sur le réseau IVAO. Hub LFKF Figari Sud Corse.</p></div>
+    <div class="footer-col"><h4>Navigation</h4><a href="index.html">Accueil</a><a href="destinations.html">Destinations</a><a href="compagnie.html">La Compagnie</a><a href="organigramme.html">Staff</a></div>
+    <div class="footer-col"><h4>Membres</h4><a href="pilotes.html">Pilotes</a><a href="reglement.html">Règlement</a><a href="gdpr.html">GDPR</a></div>
+    <div class="footer-col"><h4>Réseau</h4><a href="https://www.ivao.aero" target="_blank">IVAO.aero ↗</a><a href="https://fr.ivao.aero" target="_blank">IVAO France ↗</a></div>
+  </div>
+  <div class="footer-bottom"><p>© 2025 Air Tyrrhenia — Simulation aérienne uniquement.</p><div class="footer-badges"><span class="footer-badge">IVAO VA</span><span class="footer-badge">LFKF</span></div></div>
+</div></footer>
+<script src="main.js"></script>
+<script>
+const pilots = [
+  // Ajoutez vos pilotes ici :
+  // { name: "Jean DUPONT", vid: "123456", grade: "Pilote", status: "Actif" },
+];
+const tbody = document.getElementById('pilots-tbody');
+const countEl = document.getElementById('pilot-count');
+if (pilots.length === 0) {
+  tbody.innerHTML = `<tr><td colspan="5" style="text-align:center;padding:4rem;color:rgba(255,255,255,.3);font-style:italic;font-size:.9rem">La compagnie recrute ses premiers pilotes — Rejoignez-nous ! ✈</td></tr>`;
+} else {
+  pilots.forEach((p, i) => {
+    const isStaff = ['CEO','VP','Staff'].some(r => p.grade.includes(r));
+    tbody.innerHTML += `<tr>
+      <td style="color:rgba(255,255,255,.25);font-family:monospace;font-size:.78rem">${String(i+1).padStart(3,'0')}</td>
+      <td style="font-weight:500;color:rgba(255,255,255,.85)">✈ ${p.name}</td>
+      <td><code style="background:rgba(255,255,255,.06);padding:.2rem .55rem;border-radius:5px;font-size:.8rem;color:var(--aqua)">${p.vid}</code></td>
+      <td><span class="pilot-badge">${p.grade}</span></td>
+      <td><span class="pilot-status"><span class="status-dot" style="${p.status!=='Actif'?'background:#ef4444;box-shadow:0 0 8px #ef4444':''}"></span>${p.status}</span></td>
+    </tr>`;
+  });
+  countEl.dataset.count = pilots.filter(p=>p.status==='Actif').length;
+}
+</script>
+</body>
+</html>

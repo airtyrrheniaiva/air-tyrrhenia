@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Destinations | Air Tyrrhenia</title>
+  
+  
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<div id="cursor"></div><div id="cursor-ring"></div>
+<nav id="nav">
+  <div class="nav-wrap">
+    <a href="index.html" class="nav-logo"><img src="logo.png" alt="Air Tyrrhenia" class="nav-logo-img"/><div class="nav-logo-txt"><span class="logo-air">Air</span><span class="logo-name">Tyrrhenia</span></div></a>
+    <button class="burger" id="burger"><span></span><span></span><span></span></button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Accueil</a></li><li><a href="destinations.html" class="active">Destinations</a></li><li><a href="compagnie.html">La Compagnie</a></li><li><a href="organigramme.html">Staff</a></li><li><a href="pilotes.html">Pilotes</a></li><li><a href="reglement.html">Règlement</a></li><li><a href="gdpr.html">GDPR</a></li>
+      <li><a href="compagnie.html#inscription" class="nav-cta">Rejoindre ✈</a></li>
+    </ul>
+  </div>
+</nav>
+
+<section class="page-hero">
+  <div class="page-hero-bg" style="background-image:url('https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=1920&q=80')"></div>
+  <div class="page-hero-overlay"></div>
+  <div class="page-hero-content">
+    <div class="hero-eyebrow" style="margin-bottom:1.5rem">Depuis Figari · LFKF</div>
+    <h1>Nos <em>Destinations</em></h1>
+    <p>9 îles méditerranéennes. Des eaux turquoise, des falaises dorées, des couchers de soleil incandescents.</p>
+  </div>
+</section>
+
+<section class="section" style="background:var(--deep);padding-top:4rem">
+  <div class="dest-page-grid" style="padding:0 2rem">
+
+    <div class="dest-card-full reveal">
+      <div class="dcf-img">
+        <img src="https://images.unsplash.com/photo-1602088113235-229c19758e9f?w=600&q=80" alt="Olbia Sardaigne" loading="lazy"/>
+      </div>
+      <div class="dcf-body">
+        <div class="dcf-icao">OLB · LIEO</div>
+        <div class="dcf-name">Olbia</div>
+        <div class="dcf-region">Sardaigne, Italie</div>
+        <p class="dcf-desc">Porte d'entrée de la légendaire Costa Smeralda, Olbia s'ouvre sur des eaux émeraude parmi les plus belles au monde. Plages de sable blanc, granit rose, yachts et vie méditerranéenne authentique.</p>
+        <div class="dcf-tags"><span class="dcf-tag">✈ ~35 min</span><span class="dcf-tag">🏖️ Plages</span><span class="dcf-tag">⛵ Marina</span><span class="dcf-tag">🌊 Costa Smeralda</span></div>
+      </div>
+    </div>
+
+    <div class="dest-card-full reveal delay-1">
+      <div class="dcf-img">
+        <img src="https://images.unsplash.com/photo-1583419715916-5c7d39cf20b4?w=600&q=80" alt="Cagliari" loading="lazy"/>
+      </div>
+      <div class="dcf-body">
+        <div class="dcf-icao">CAG · LIEE</div>
+        <div class="dcf-name">Cagliari</div>
+        <div class="dcf-region">Sardaigne, Italie</div>
+        <p class="dcf-desc">Capitale de la Sardaigne, Cagliari allie histoire millénaire, gastronomie exceptionnelle et plages accessibles. La Cittadella et ses ruelles blanches dominent la mer depuis leurs bastions.</p>
+        <div class="dcf-tags"><span class="dcf-tag">✈ ~45 min</span><span class="dcf-tag">🏛️ Histoire</span><span class="dcf-tag">🍷 Gastronomie</span></div>
+      </div>
+    </div>
+
+    <div class="dest-card-full reveal delay-2">
+      <div class="dcf-img">
+        <img src="https://images.unsplash.com/photo-1569949166635-c9e3f1dff5f4?w=600&q=80" alt="Palma" loading="lazy"/>
+      </div>
+      <div class="dcf-body">
+        <div class="dcf-icao">PMI · LEPA</div>
+        <div class="dcf-name">Palma de Majorque</div>
+        <div class="dcf-region">Îles Baléares, Espagne</div>
+        <p class="dcf-desc">La cathédrale gothique de La Seu se dresse face à la mer dans toute sa magnificence. Palma est une ville polyvalente, élégante et vivante, entourée de criques et de collines dorées.</p>
+        <div class="dcf-tags"><span class="dcf-tag">✈ ~1h10</span><span class="dcf-tag">⛪ Cathédrale</span><span class="dcf-tag">🏖️ Baies</span></div>
+      </div>
+    </div>
+
+    <div class="dest-card-full reveal">
+      <div class="dcf-img">
+        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80" alt="Ibiza" loading="lazy"/>
+      </div>
+      <div class="dcf-body">
+        <div class="dcf-icao">IBZ · LEIB</div>
+        <div class="dcf-name">Ibiza</div>
+        <div class="dcf-region">Îles Baléares, Espagne</div>
+        <p class="dcf-desc">Ibiza est une île aux mille visages : la fête légendaire de Sant Antoni, mais aussi des calanques d'un bleu impossible, des villages blancs millénaires classés UNESCO et une lumière unique au monde.</p>
+        <div class="dcf-tags"><span class="dcf-tag">✈ ~1h05</span><span class="dcf-tag">🌅 Couchers de soleil</span><span class="dcf-tag">🏺 UNESCO</span></div>
+      </div>
+    </div>
+
+    <div class="dest-card-full reveal delay-1">
+      <div class="dcf-img">
+        <img src="https://images.unsplash.com/photo-1564867160877-e54d3e4f27e0?w=600&q=80" alt="Minorque" loading="lazy"/>
+      </div>
+      <div class="dcf-body">
+        <div class="dcf-icao">MAH · LEMH</div>
+        <div class="dcf-name">Minorque</div>
+        <div class="dcf-region">Îles Baléares, Espagne</div>
+        <p class="dcf-desc">Réserve de biosphère de l'UNESCO, Minorque est l'île préservée des Baléares. Plages vierges, sites mégalithiques talayotiques et nature intacte pour une évasion hors du temps.</p>
+        <div class="dcf-tags"><span class="dcf-tag">✈ ~1h15</span><span class="dcf-tag">🌿 Biosphère</span><span class="dcf-tag">🪨 Talayots</span></div>
+      </div>
+    </div>
+
+    <div class="dest-card-full reveal delay-2">
+      <div class="dcf-img">
+        <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?w=600&q=80" alt="Catane Sicile" loading="lazy"/>
+      </div>
+      <div class="dcf-body">
+        <div class="dcf-icao">CTA · LICC</div>
+        <div class="dcf-name">Catane</div>
+        <div class="dcf-region">Sicile, Italie</div>
+        <p class="dcf-desc">Au pied de l'Etna en majesté, Catane est une ville baroque volcanique et vibrante. Ses marchés colorés de la Pescheria, son architecture de lave noire et ses arancini légendaires en font une escale inoubliable.</p>
+        <div class="dcf-tags"><span class="dcf-tag">✈ ~55 min</span><span class="dcf-tag">🌋 Etna</span><span class="dcf-tag">🍋 Sicile</span></div>
+      </div>
+    </div>
+
+    <div class="dest-card-full reveal">
+      <div class="dcf-img">
+        <img src="https://images.unsplash.com/photo-1518895949257-7621c3c786d7?w=600&q=80" alt="Malte" loading="lazy"/>
+      </div>
+      <div class="dcf-body">
+        <div class="dcf-icao">MLA · LMML</div>
+        <div class="dcf-name">Malte</div>
+        <div class="dcf-region">République de Malte</div>
+        <p class="dcf-desc">Carrefour de civilisations, Malte est une île-musée à ciel ouvert. La Valette baroque, Mdina la cité silencieuse, les temples mégalithiques et les criques de cristal de Gozo composent une tapisserie unique.</p>
+        <div class="dcf-tags"><span class="dcf-tag">✈ ~1h30</span><span class="dcf-tag">🏛️ Mégalithes</span><span class="dcf-tag">🤿 Plongée</span></div>
+      </div>
+    </div>
+
+    <div class="dest-card-full reveal delay-1">
+      <div class="dcf-img">
+        <img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?w=600&q=80" alt="Corfou" loading="lazy"/>
+      </div>
+      <div class="dcf-body">
+        <div class="dcf-icao">CFU · LGKR</div>
+        <div class="dcf-name">Corfou</div>
+        <div class="dcf-region">Îles Ioniennes, Grèce</div>
+        <p class="dcf-desc">Corfou est la perle ionienne, une île verdoyante et romantique aux eaux couleur émeraude. Architecture vénitienne, oliviers millénaires, villages byzantins et plages de sable roux entre falaises calcaires.</p>
+        <div class="dcf-tags"><span class="dcf-tag">✈ ~1h40</span><span class="dcf-tag">🫒 Olivier</span><span class="dcf-tag">🏛️ Vénitien</span></div>
+      </div>
+    </div>
+
+    <div class="dest-card-full reveal delay-2">
+      <div class="dcf-img">
+        <img src="https://images.unsplash.com/photo-1555993539-1732b0258235?w=600&q=80" alt="Héraklion Crète" loading="lazy"/>
+      </div>
+      <div class="dcf-body">
+        <div class="dcf-icao">HER · LGIR</div>
+        <div class="dcf-name">Héraklion</div>
+        <div class="dcf-region">Crète, Grèce</div>
+        <p class="dcf-desc">Porte de la plus grande île grecque, Héraklion ouvre sur les merveilles de la civilisation minoenne et les plages légendaires de Crète. Knossos, le palais mythique, et Elafonisi, la plage rose, attendent.</p>
+        <div class="dcf-tags"><span class="dcf-tag">✈ ~2h00</span><span class="dcf-tag">🏺 Minoens</span><span class="dcf-tag">☀️ Soleil</span></div>
+      </div>
+    </div>
+
+  </div>
+  <div style="text-align:center;margin-top:4rem;padding:0 2rem" class="reveal">
+    <a href="compagnie.html" class="btn btn-primary" style="font-size:1rem;padding:1rem 2.5rem">Rejoindre la compagnie pour voler ✈</a>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div><div class="footer-brand"><img src="logo.png" alt="Air Tyrrhenia" class="footer-brand-img"/><div class="nav-logo-txt"><span class="logo-air">Air</span><span class="logo-name">Tyrrhenia</span></div></div><p class="footer-tagline">Compagnie Aérienne Virtuelle sur le réseau IVAO. Hub LFKF Figari Sud Corse.</p></div>
+      <div class="footer-col"><h4>Navigation</h4><a href="index.html">Accueil</a><a href="destinations.html">Destinations</a><a href="compagnie.html">La Compagnie</a><a href="organigramme.html">Staff</a></div>
+      <div class="footer-col"><h4>Membres</h4><a href="pilotes.html">Pilotes</a><a href="reglement.html">Règlement</a><a href="gdpr.html">GDPR</a><a href="compagnie.html">Rejoindre</a></div>
+      <div class="footer-col"><h4>Réseau</h4><a href="https://www.ivao.aero" target="_blank">IVAO.aero ↗</a><a href="https://fr.ivao.aero" target="_blank">IVAO France ↗</a></div>
+    </div>
+    <div class="footer-bottom"><p>© 2025 Air Tyrrhenia — Simulation aérienne uniquement.</p><div class="footer-badges"><span class="footer-badge">IVAO VA</span><span class="footer-badge">LFKF Hub</span></div></div>
+  </div>
+</footer>
+<script src="main.js"></script>
+</body>
+</html>

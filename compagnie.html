@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>La Compagnie & Inscription | Air Tyrrhenia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<div id="cursor"></div><div id="cursor-ring"></div>
+<nav id="nav"><div class="nav-wrap">
+  <a href="index.html" class="nav-logo"><img src="logo.png" alt="Air Tyrrhenia" class="nav-logo-img"/><div class="nav-logo-txt"><span class="logo-air">Air</span><span class="logo-name">Tyrrhenia</span></div></a>
+  <button class="burger" id="burger"><span></span><span></span><span></span></button>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="index.html">Accueil</a></li><li><a href="destinations.html">Destinations</a></li><li><a href="compagnie.html" class="active">La Compagnie</a></li><li><a href="organigramme.html">Staff</a></li><li><a href="pilotes.html">Pilotes</a></li><li><a href="reglement.html">Règlement</a></li><li><a href="gdpr.html">GDPR</a></li>
+    <li><a href="#inscription" class="nav-cta">Rejoindre ✈</a></li>
+  </ul>
+</div></nav>
+
+<section class="page-hero">
+  <div class="page-hero-bg" style="background-image:url('https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=1920&q=80')"></div>
+  <div class="page-hero-overlay"></div>
+  <div class="page-hero-content">
+    <div class="page-eyebrow">Virtual Airline · IVAO France</div>
+    <h1>La <em>Compagnie</em></h1>
+    <p>Née de l'identité corse, guidée par la tête de Maure. Air Tyrrhenia relie les îles de la Méditerranée.</p>
+  </div>
+</section>
+
+<!-- PRÉSENTATION -->
+<section class="section" style="background:var(--navy)">
+  <div class="content-inner" style="max-width:1200px;margin:0 auto">
+    <div>
+      <div class="section-tag reveal">Notre identité</div>
+      <h2 class="section-title reveal d1">Une VA à l'âme<br><em>corse</em></h2>
+      <p class="section-body reveal d2">Air Tyrrhenia tire son nom de la mer Tyrrhénienne, qui baigne les côtes de la Corse, de la Sardaigne et de la Sicile. Notre emblème, la tête de Maure corse entourée d'ailes stylisées, incarne la fierté insulaire et l'esprit de liberté de l'aviation.</p>
+      <p class="section-body reveal d3" style="margin-top:1rem">Basée à l'aéroport de Figari Sud Corse (LFKF), notre VA propose des liaisons régionales entre les îles de la Méditerranée, en vols courts et moyens courriers sur le réseau IVAO.</p>
+      <div class="feat-list reveal d4">
+        <div class="feat-item"><div class="feat-icon">🏝️</div><div><div class="feat-title">9 destinations insulaires</div><div class="feat-desc">Sardaigne, Baléares, Sicile, Malte, Îles Ioniennes, Crète.</div></div></div>
+        <div class="feat-item"><div class="feat-icon">✈️</div><div><div class="feat-title">IVAO certifié</div><div class="feat-desc">Procédures réalistes, ATC en ligne, PIREPs obligatoires.</div></div></div>
+        <div class="feat-item"><div class="feat-icon">🎯</div><div><div class="feat-title">Certification IVAO France</div><div class="feat-desc">VA sérieuse visant la certification officielle de la division française.</div></div></div>
+        <div class="feat-item"><div class="feat-icon">🤝</div><div><div class="feat-title">Communauté ouverte</div><div class="feat-desc">Tous niveaux bienvenus. Entraide, passion et convivialité.</div></div></div>
+      </div>
+    </div>
+    <div class="reveal-r" style="display:flex;flex-direction:column;gap:1.5rem;position:sticky;top:110px">
+      <div style="border-radius:var(--rl);overflow:hidden;height:280px;position:relative">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=700&q=80" alt="Méditerranée" style="width:100%;height:100%;object-fit:cover;filter:brightness(.75) saturate(1.2)"/>
+        <div style="position:absolute;inset:0;background:linear-gradient(to top,rgba(8,15,30,.8) 0%,transparent 60%)"></div>
+        <div style="position:absolute;bottom:1.4rem;left:1.4rem"><div style="font-family:'Cormorant Garamond',serif;font-size:1.3rem;color:#fff">La mer Tyrrhénienne</div><div style="font-size:.75rem;color:var(--gold-l);margin-top:3px">Notre terrain de jeu</div></div>
+      </div>
+      <div style="border-radius:var(--rl);overflow:hidden;height:190px;position:relative">
+        <img src="https://images.unsplash.com/photo-1464037866556-6812c9d1c72e?w=700&q=80" alt="Vue aérienne" style="width:100%;height:100%;object-fit:cover;filter:brightness(.7) saturate(1.2)"/>
+        <div style="position:absolute;inset:0;background:linear-gradient(to top,rgba(8,15,30,.8) 0%,transparent 60%)"></div>
+        <div style="position:absolute;bottom:1.4rem;left:1.4rem"><div style="font-family:'Cormorant Garamond',serif;font-size:1.2rem;color:#fff">Figari · LFKF</div><div style="font-size:.72rem;color:rgba(255,255,255,.5);margin-top:3px">Corse du Sud · Hub principal</div></div>
+      </div>
+      <div style="background:linear-gradient(135deg,rgba(200,149,26,.08),rgba(26,58,110,.05));border:1px solid rgba(200,149,26,.15);border-radius:var(--r);padding:1.4rem;text-align:center">
+        <img src="logo.png" alt="Air Tyrrhenia" style="width:90px;height:90px;object-fit:contain;filter:drop-shadow(0 4px 16px rgba(200,149,26,.3));margin-bottom:.75rem;display:block;margin-left:auto;margin-right:auto"/>
+        <div style="font-family:'Cormorant Garamond',serif;font-size:1.25rem;color:var(--white)">Air Tyrrhenia</div>
+        <div style="font-size:.68rem;letter-spacing:.15em;text-transform:uppercase;color:var(--gold-l);margin-top:3px">Compagnie Aérienne Corse</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMMENT REJOINDRE -->
+<section class="cinema" style="height:55vh">
+  <div class="cinema-bg" style="background-image:url('https://images.unsplash.com/photo-1583697694775-808e03a5e52d?w=1920&q=80')"></div>
+  <div class="cinema-overlay"></div>
+  <div class="cinema-content">
+    <p class="cinema-quote reveal">"Rejoignez la <span>tête de Maure</span><br>et volez vers les îles"</p>
+    <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;margin-top:1.5rem" class="reveal d2">
+      <a href="reglement.html" class="btn btn-glass">Lire le règlement</a>
+      <a href="#inscription" class="btn btn-gold">Remplir le formulaire ↓</a>
+    </div>
+  </div>
+</section>
+
+<!-- ÉTAPES -->
+<section class="section" style="background:var(--deep)">
+  <div style="max-width:900px;margin:0 auto;text-align:center">
+    <div class="section-tag reveal" style="justify-content:center">Processus d'admission</div>
+    <h2 class="section-title reveal d1">Comment <em>intégrer</em> Air Tyrrhenia ?</h2>
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;margin:3rem 0" class="reveal d2">
+      <div style="padding:1.4rem;background:var(--mist);border:1px solid rgba(255,255,255,.06);border-radius:var(--r);text-align:center">
+        <div style="font-size:2.2rem;margin-bottom:.65rem">🌐</div>
+        <div style="font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-l);font-weight:700;margin-bottom:.4rem">Étape 1</div>
+        <div style="font-size:.88rem;font-weight:600;color:var(--white);margin-bottom:.35rem">Compte IVAO</div>
+        <div style="font-size:.76rem;color:rgba(255,255,255,.4);line-height:1.6">Créez un compte gratuit sur ivao.aero</div>
+      </div>
+      <div style="padding:1.4rem;background:var(--mist);border:1px solid rgba(255,255,255,.06);border-radius:var(--r);text-align:center">
+        <div style="font-size:2.2rem;margin-bottom:.65rem">📋</div>
+        <div style="font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-l);font-weight:700;margin-bottom:.4rem">Étape 2</div>
+        <div style="font-size:.88rem;font-weight:600;color:var(--white);margin-bottom:.35rem">Règlement</div>
+        <div style="font-size:.76rem;color:rgba(255,255,255,.4);line-height:1.6">Lisez et acceptez notre règlement</div>
+      </div>
+      <div style="padding:1.4rem;background:var(--mist);border:1px solid rgba(255,255,255,.06);border-radius:var(--r);text-align:center">
+        <div style="font-size:2.2rem;margin-bottom:.65rem">✍️</div>
+        <div style="font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-l);font-weight:700;margin-bottom:.4rem">Étape 3</div>
+        <div style="font-size:.88rem;font-weight:600;color:var(--white);margin-bottom:.35rem">Formulaire</div>
+        <div style="font-size:.76rem;color:rgba(255,255,255,.4);line-height:1.6">Remplissez la fiche d'inscription ci-dessous</div>
+      </div>
+      <div style="padding:1.4rem;background:var(--mist);border:1px solid rgba(255,255,255,.06);border-radius:var(--r);text-align:center">
+        <div style="font-size:2.2rem;margin-bottom:.65rem">✈️</div>
+        <div style="font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-l);font-weight:700;margin-bottom:.4rem">Étape 4</div>
+        <div style="font-size:.88rem;font-weight:600;color:var(--white);margin-bottom:.35rem">Vol inaugural</div>
+        <div style="font-size:.76rem;color:rgba(255,255,255,.4);line-height:1.6">Effectuez votre 1er vol depuis LFKF</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FORMULAIRE D'INSCRIPTION -->
+<section class="section form-section" id="inscription" style="padding-top:3rem">
+  <div class="form-wrap">
+    <div class="section-tag reveal" style="justify-content:center;text-align:center">Fiche d'adhésion officielle</div>
+    <h2 class="section-title reveal d1" style="text-align:center;margin-bottom:.5rem">Rejoindre <em>Air Tyrrhenia</em></h2>
+    <p class="section-body reveal d2" style="text-align:center;margin-bottom:0">Remplissez ce formulaire pour soumettre votre candidature. Le staff vous contactera sous 48h.</p>
+
+    <div class="form-card reveal d3">
+      <div class="form-header">
+        <div class="form-header-icon">✦</div>
+        <div>
+          <h3>Fiche d'inscription — Air Tyrrhenia</h3>
+          <p>Tous les champs marqués * sont obligatoires.</p>
+        </div>
+      </div>
+
+      <form id="inscriptionForm">
+        <div class="form-grid">
+
+          <!-- IDENTITÉ -->
+          <div class="form-section-title">Identité du candidat</div>
+
+          <div class="form-group">
+            <label class="form-label" for="prenom">Prénom <span>*</span></label>
+            <input class="form-input" type="text" id="prenom" name="prenom" placeholder="Votre prénom" required/>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="nom">Nom <span>*</span></label>
+            <input class="form-input" type="text" id="nom" name="nom" placeholder="Votre nom de famille" required/>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="email">Adresse e-mail <span>*</span></label>
+            <input class="form-input" type="email" id="email" name="email" placeholder="votre@email.com" required/>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="age">Âge <span>*</span></label>
+            <input class="form-input" type="number" id="age" name="age" placeholder="Votre âge" min="16" max="99" required/>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="pays">Pays de résidence <span>*</span></label>
+            <select class="form-select" id="pays" name="pays" required>
+              <option value="" disabled selected>Sélectionner...</option>
+              <option value="FR">France</option>
+              <option value="IT">Italie</option>
+              <option value="ES">Espagne</option>
+              <option value="BE">Belgique</option>
+              <option value="CH">Suisse</option>
+              <option value="LU">Luxembourg</option>
+              <option value="MC">Monaco</option>
+              <option value="other">Autre</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="discord">Pseudo Discord <span style="color:rgba(255,255,255,.35);font-weight:400;text-transform:none;letter-spacing:0;margin-left:4px">facultatif</span></label>
+            <input class="form-input" type="text" id="discord" name="discord" placeholder="Pseudo#0000 ou @pseudo"/>
+          </div>
+
+          <!-- IVAO -->
+          <div class="form-section-title">Informations IVAO</div>
+
+          <div class="form-group">
+            <label class="form-label" for="vid">VID IVAO <span>*</span></label>
+            <input class="form-input" type="text" id="vid" name="vid" placeholder="Ex : 123456" pattern="[0-9]{5,7}" required/>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="rating">Rating pilote IVAO <span>*</span></label>
+            <select class="form-select" id="rating" name="rating" required>
+              <option value="" disabled selected>Sélectionner...</option>
+              <option value="FS1">FS1 — First Steps 1</option>
+              <option value="FS2">FS2 — First Steps 2</option>
+              <option value="FS3">FS3 — First Steps 3</option>
+              <option value="PP">PP — Private Pilot</option>
+              <option value="SPP">SPP — Senior Private Pilot</option>
+              <option value="CP">CP — Commercial Pilot</option>
+              <option value="ATP">ATP — Airline Transport Pilot</option>
+              <option value="SFO">SFO — Senior First Officer</option>
+              <option value="CAP">CAP — Captain</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="heures">Heures de vol IVAO estimées <span>*</span></label>
+            <select class="form-select" id="heures" name="heures" required>
+              <option value="" disabled selected>Sélectionner...</option>
+              <option value="0-10">Moins de 10h (débutant)</option>
+              <option value="10-50">10 à 50h</option>
+              <option value="50-150">50 à 150h</option>
+              <option value="150-500">150 à 500h</option>
+              <option value="500+">Plus de 500h</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="simu">Simulateur de vol utilisé <span>*</span></label>
+            <select class="form-select" id="simu" name="simu" required>
+              <option value="" disabled selected>Sélectionner...</option>
+              <option value="MSFS">Microsoft Flight Simulator 2020/2024</option>
+              <option value="P3D">Prepar3D (P3D)</option>
+              <option value="XP12">X-Plane 12</option>
+              <option value="XP11">X-Plane 11</option>
+              <option value="FSX">FSX / FSX:SE</option>
+              <option value="FS9">FS9 (FS2004)</option>
+              <option value="multi">Plusieurs simulateurs</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="appareils">Appareils favoris <span style="color:rgba(255,255,255,.35);font-weight:400;text-transform:none;letter-spacing:0;margin-left:4px">facultatif</span></label>
+            <input class="form-input" type="text" id="appareils" name="appareils" placeholder="Ex : ATR 72, Dash 8, A320..."/>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="regles">Connaissances des règles IVAO <span>*</span></label>
+            <select class="form-select" id="regles" name="regles" required>
+              <option value="" disabled selected>Sélectionner...</option>
+              <option value="debutant">Débutant — j'apprends</option>
+              <option value="basique">Basique — je connais les fondamentaux</option>
+              <option value="intermediaire">Intermédiaire — à l'aise en ligne</option>
+              <option value="avance">Avancé — procédures IFR maîtrisées</option>
+            </select>
+          </div>
+
+          <!-- MOTIVATION -->
+          <div class="form-section-title">Motivation & disponibilité</div>
+
+          <div class="form-group full">
+            <label class="form-label" for="motivation">Pourquoi souhaitez-vous rejoindre Air Tyrrhenia ? <span>*</span></label>
+            <textarea class="form-textarea" id="motivation" name="motivation" placeholder="Parlez-nous de votre passion pour l'aviation, votre intérêt pour la Méditerranée et la Corse, pourquoi cette VA vous attire..." style="min-height:110px" required></textarea>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="dispo">Disponibilité mensuelle estimée <span>*</span></label>
+            <select class="form-select" id="dispo" name="dispo" required>
+              <option value="" disabled selected>Sélectionner...</option>
+              <option value="1-2">1 à 2 vols / mois (minimum requis)</option>
+              <option value="3-5">3 à 5 vols / mois</option>
+              <option value="6-10">6 à 10 vols / mois</option>
+              <option value="10+">Plus de 10 vols / mois</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="atc">ATC — vous communiquez en ligne ? <span>*</span></label>
+            <select class="form-select" id="atc" name="atc" required>
+              <option value="" disabled selected>Sélectionner...</option>
+              <option value="toujours">Toujours quand possible</option>
+              <option value="souvent">Souvent</option>
+              <option value="parfois">Parfois</option>
+              <option value="jamais">Pas encore / en apprentissage</option>
+            </select>
+          </div>
+          <div class="form-group full">
+            <label class="form-label" for="experience">Expérience VA précédente <span style="color:rgba(255,255,255,.35);font-weight:400;text-transform:none;letter-spacing:0;margin-left:4px">facultatif</span></label>
+            <textarea class="form-textarea" id="experience" name="experience" placeholder="Avez-vous déjà appartenu à une autre Virtual Airline ? Si oui, laquelle et pendant combien de temps ?" style="min-height:80px"></textarea>
+          </div>
+          <div class="form-group full">
+            <label class="form-label" for="competences">Compétences utiles à la VA <span style="color:rgba(255,255,255,.35);font-weight:400;text-transform:none;letter-spacing:0;margin-left:4px">facultatif</span></label>
+            <textarea class="form-textarea" id="competences" name="competences" placeholder="Développement web, design graphique, connaissance de la Corse / Méditerranée, pilote réel, contrôleur aérien, etc." style="min-height:80px"></textarea>
+          </div>
+
+          <!-- CONSENTEMENTS -->
+          <div class="form-section-title">Engagements & consentements</div>
+
+          <div class="form-group full">
+            <label class="form-check">
+              <input type="checkbox" name="reglement" required/>
+              <span class="form-check-text"><strong>J'ai lu et j'accepte le <a href="reglement.html">règlement intérieur</a></strong> d'Air Tyrrhenia dans son intégralité. Je m'engage à le respecter.</span>
+            </label>
+          </div>
+          <div class="form-group full">
+            <label class="form-check">
+              <input type="checkbox" name="gdpr" required/>
+              <span class="form-check-text"><strong>J'accepte la <a href="gdpr.html">politique GDPR</a></strong> et consens au traitement de mes données personnelles dans le cadre de mon adhésion à Air Tyrrhenia.</span>
+            </label>
+          </div>
+          <div class="form-group full">
+            <label class="form-check">
+              <input type="checkbox" name="activite" required/>
+              <span class="form-check-text"><strong>Je m'engage à maintenir une activité minimale</strong> d'au moins 1 vol par mois sous les couleurs d'Air Tyrrhenia et à prévenir le staff en cas d'absence prolongée.</span>
+            </label>
+          </div>
+          <div class="form-group full">
+            <label class="form-check">
+              <input type="checkbox" name="affichage"/>
+              <span class="form-check-text">J'accepte que mon nom et mon VID IVAO soient <strong>affichés publiquement</strong> sur la page pilotes du site officiel. <em>(facultatif)</em></span>
+            </label>
+          </div>
+
+          <div class="form-group full" style="margin-top:.5rem">
+            <button type="submit" class="form-submit">
+              ✦ Soumettre ma candidature
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="width:16px;height:16px"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+            <p class="form-note">Votre candidature sera examinée par le staff dans les 48 heures. Vous recevrez une réponse à l'adresse e-mail fournie. En cas de question, contactez-nous via Discord ou IVAO.</p>
+          </div>
+
+        </div>
+      </form>
+
+      <!-- SUCCESS MESSAGE -->
+      <div id="formSuccess" class="form-success">
+        <div class="icon">✦</div>
+        <h4>Candidature envoyée !</h4>
+        <p>Merci pour votre intérêt pour Air Tyrrhenia. Notre staff examinera votre dossier et vous contactera sous 48h à l'adresse e-mail indiquée.<br/><br/>Bienvenue dans la communauté méditerranéenne !</p>
+        <a href="index.html" class="btn btn-gold" style="margin-top:1.5rem">Retour à l'accueil</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer"><div class="footer-inner">
+  <div class="footer-top">
+    <div><div class="footer-brand"><img src="logo.png" alt="Air Tyrrhenia" class="footer-brand-img"/><div class="nav-logo-txt"><span class="logo-air">Air</span><span class="logo-name">Tyrrhenia</span></div></div><p class="footer-tagline">Compagnie Aérienne Virtuelle sur le réseau IVAO. Hub LFKF Figari Sud Corse.</p></div>
+    <div class="footer-col"><h4>Navigation</h4><a href="index.html">Accueil</a><a href="destinations.html">Destinations</a><a href="compagnie.html">La Compagnie</a><a href="organigramme.html">Staff</a></div>
+    <div class="footer-col"><h4>Membres</h4><a href="pilotes.html">Pilotes</a><a href="reglement.html">Règlement</a><a href="gdpr.html">GDPR</a><a href="#inscription">Rejoindre</a></div>
+    <div class="footer-col"><h4>Réseau</h4><a href="https://www.ivao.aero" target="_blank">IVAO.aero ↗</a><a href="https://fr.ivao.aero" target="_blank">IVAO France ↗</a></div>
+  </div>
+  <div class="footer-bottom"><p>© 2025 Air Tyrrhenia — Simulation aérienne uniquement.</p><div class="footer-badges"><span class="footer-badge">IVAO VA</span><span class="footer-badge">LFKF</span><span class="footer-badge">Corse</span></div></div>
+</div></footer>
+<script src="main.js"></script>
+<style>
+@media(max-width:768px){.content-inner{grid-template-columns:1fr!important}}
+@media(max-width:600px){[style*="grid-template-columns:repeat(4"]{grid-template-columns:1fr 1fr!important}}
+</style>
+</body>
+</html>

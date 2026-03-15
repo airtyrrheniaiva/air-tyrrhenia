@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Air Tyrrhenia — Compagnie Aérienne Corse · IVAO</title>
+  <meta name="description" content="Air Tyrrhenia, compagnie aérienne virtuelle basée à Figari Sud Corse (LFKF). Réseau de 9 îles méditerranéennes sur IVAO."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<div id="cursor"></div>
+<div id="cursor-ring"></div>
+
+<nav id="nav">
+  <div class="nav-wrap">
+    <a href="index.html" class="nav-logo">
+      <img src="logo.png" alt="Air Tyrrhenia" class="nav-logo-img"/>
+      <div class="nav-logo-txt">
+        <span class="logo-air">Air</span>
+        <span class="logo-name">Tyrrhenia</span>
+      </div>
+    </a>
+    <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" class="active">Accueil</a></li>
+      <li><a href="destinations.html">Destinations</a></li>
+      <li><a href="compagnie.html">La Compagnie</a></li>
+      <li><a href="organigramme.html">Staff</a></li>
+      <li><a href="pilotes.html">Pilotes</a></li>
+      <li><a href="reglement.html">Règlement</a></li>
+      <li><a href="gdpr.html">GDPR</a></li>
+      <li><a href="compagnie.html#inscription" class="nav-cta">Rejoindre ✈</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg">
+    <div class="hero-img" id="heroBg"></div>
+    <div class="hero-grad"></div>
+    <div class="hero-particles" id="particles"></div>
+  </div>
+  <div class="hero-content">
+    <div class="hero-badge">Compagnie Aérienne Virtuelle · IVAO · LFKF</div>
+    <img src="logo.png" alt="Air Tyrrhenia" class="hero-logo-center"/>
+    <h1 class="hero-h1">Air<br><em>Tyrrhenia</em></h1>
+    <p class="hero-sub">La tête de Maure corse s'envole vers la Méditerranée.<br>Volez entre les plus belles îles depuis Figari Sud Corse.</p>
+    <div class="hero-actions">
+      <a href="destinations.html" class="btn btn-gold">
+        Nos destinations
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+      <a href="compagnie.html#inscription" class="btn btn-glass">Rejoindre la VA</a>
+    </div>
+  </div>
+  <div class="scroll-hint">
+    <div class="scroll-mouse"></div>
+    <span class="scroll-lbl">Découvrir</span>
+  </div>
+  <div class="hero-stats">
+    <div class="hero-stats-inner">
+      <div class="hstat"><div class="hstat-n" data-count="9">0</div><div class="hstat-l">Destinations</div></div>
+      <div class="hstat"><div class="hstat-n">LFKF</div><div class="hstat-l">Hub Figari</div></div>
+      <div class="hstat"><div class="hstat-n">IVAO</div><div class="hstat-l">Réseau officiel</div></div>
+      <div class="hstat"><div class="hstat-n" data-count="0">0</div><div class="hstat-l">Pilotes actifs</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- DESTINATIONS PREVIEW -->
+<section class="section dest-section">
+  <div style="max-width:1300px;margin:0 auto">
+    <div class="dest-intro">
+      <div>
+        <div class="section-tag reveal">Nos routes</div>
+        <h2 class="section-title reveal d1">Les îles que<br>nous <em>relions</em></h2>
+      </div>
+      <div style="display:flex;flex-direction:column;justify-content:flex-end;gap:1.2rem">
+        <p class="section-body reveal d2">Depuis Figari, chaque décollage est le début d'un voyage vers les eaux cristallines et les rivages dorés de la Méditerranée.</p>
+        <a href="destinations.html" class="btn btn-gold reveal d3" style="align-self:flex-start">
+          Toutes les destinations
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="dest-masonry">
+      <div class="dest-tile reveal d1"><div class="tile-img d-olbia"></div><div class="tile-overlay"></div><div class="tile-body"><div class="tile-icao">LIEO</div><div class="tile-name">Olbia</div><div class="tile-region">Sardaigne · Italie</div></div><div class="tile-arr">→</div></div>
+      <div class="dest-tile reveal d2"><div class="tile-img d-ibiza"></div><div class="tile-overlay"></div><div class="tile-body"><div class="tile-icao">LEIB</div><div class="tile-name">Ibiza</div><div class="tile-region">Baléares · Espagne</div></div><div class="tile-arr">→</div></div>
+      <div class="dest-tile reveal d3"><div class="tile-img d-cagliari"></div><div class="tile-overlay"></div><div class="tile-body"><div class="tile-icao">LIEE</div><div class="tile-name">Cagliari</div><div class="tile-region">Sardaigne · Italie</div></div><div class="tile-arr">→</div></div>
+      <div class="dest-tile reveal d1"><div class="tile-img d-mallorca"></div><div class="tile-overlay"></div><div class="tile-body"><div class="tile-icao">LEPA</div><div class="tile-name">Palma de Majorque</div><div class="tile-region">Baléares · Espagne</div></div><div class="tile-arr">→</div></div>
+      <div class="dest-tile reveal d2"><div class="tile-img d-corfu"></div><div class="tile-overlay"></div><div class="tile-body"><div class="tile-icao">LGKR</div><div class="tile-name">Corfou</div><div class="tile-region">Ioniennes · Grèce</div></div><div class="tile-arr">→</div></div>
+      <div class="dest-tile reveal d3"><div class="tile-img d-malta"></div><div class="tile-overlay"></div><div class="tile-body"><div class="tile-icao">LMML</div><div class="tile-name">Malte</div><div class="tile-region">République de Malte</div></div><div class="tile-arr">→</div></div>
+      <div class="dest-tile reveal d1"><div class="tile-img d-minorca"></div><div class="tile-overlay"></div><div class="tile-body"><div class="tile-icao">LEMH</div><div class="tile-name">Minorque</div><div class="tile-region">Baléares · Espagne</div></div><div class="tile-arr">→</div></div>
+      <div class="dest-tile reveal d2"><div class="tile-img d-heraklion"></div><div class="tile-overlay"></div><div class="tile-body"><div class="tile-icao">LGIR</div><div class="tile-name">Héraklion</div><div class="tile-region">Crète · Grèce</div></div><div class="tile-arr">→</div></div>
+      <div class="dest-tile reveal d3"><div class="tile-img d-catania"></div><div class="tile-overlay"></div><div class="tile-body"><div class="tile-icao">LICC</div><div class="tile-name">Catane</div><div class="tile-region">Sicile · Italie</div></div><div class="tile-arr">→</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CINEMA -->
+<section class="cinema">
+  <div class="cinema-bg" style="background-image:url('https://images.unsplash.com/photo-1530521954074-e64f6810b32d?w=1920&q=80')"></div>
+  <div class="cinema-overlay"></div>
+  <div class="cinema-content">
+    <p class="cinema-quote reveal">"La Corse dans le cœur,<br>la <span>Méditerranée</span> sous les ailes"</p>
+    <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;margin-top:1.5rem" class="reveal d2">
+      <a href="compagnie.html" class="btn btn-glass">Découvrir la VA</a>
+      <a href="compagnie.html#inscription" class="btn btn-gold">Rejoindre maintenant</a>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about-section section">
+  <div class="about-inner" style="max-width:1300px;margin:0 auto">
+    <div class="about-visual reveal-l">
+      <div class="about-photo" style="background-image:url('https://images.unsplash.com/photo-1464037866556-6812c9d1c72e?w=900&q=80')"></div>
+      <div class="about-photo-overlay"></div>
+      <div class="about-badge">
+        <div class="about-badge-title">Figari Sud Corse</div>
+        <div class="about-badge-sub">LFKF · Hub Principal · Corse, France</div>
+      </div>
+    </div>
+    <div class="about-text reveal-r">
+      <div class="section-tag">La Compagnie</div>
+      <h2 class="section-title">Une VA née de<br>la <em>Corse</em></h2>
+      <p class="section-body" style="margin-bottom:0">Air Tyrrhenia est une Virtual Airline opérant sur le réseau IVAO, née de l'identité corse. La tête de Maure, symbole millénaire de la Corse, guide nos vols vers les îles de la mer Tyrrhénienne et au-delà.</p>
+      <div class="feat-list">
+        <div class="feat-item"><div class="feat-icon">🏝️</div><div><div class="feat-title">Réseau insulaire unique</div><div class="feat-desc">9 destinations depuis LFKF Figari. Sardaigne, Baléares, Sicile, Malte, Grèce.</div></div></div>
+        <div class="feat-item"><div class="feat-icon">✈️</div><div><div class="feat-title">Simulation réaliste IVAO</div><div class="feat-desc">Procédures IFR/VFR, ATC en ligne, plans de vol ICAO authentiques.</div></div></div>
+        <div class="feat-item"><div class="feat-icon">🤝</div><div><div class="feat-title">Communauté corse & méditerranéenne</div><div class="feat-desc">Une VA à l'identité forte, chaleureuse, ouverte à tous les niveaux.</div></div></div>
+      </div>
+      <a href="compagnie.html" class="btn btn-gold" style="align-self:flex-start">En savoir plus →</a>
+    </div>
+  </div>
+</section>
+
+<!-- HUB -->
+<section class="hub-section section">
+  <div class="hub-inner">
+    <div class="hub-map-wrap reveal-l">
+      <svg class="hub-map-svg" viewBox="0 0 500 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <radialGradient id="hg" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#C8951A" stop-opacity=".12"/>
+            <stop offset="100%" stop-color="#C8951A" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <circle cx="250" cy="250" r="230" fill="url(#hg)"/>
+        <circle cx="250" cy="250" r="170" stroke="rgba(200,149,26,.07)" stroke-width="1"/>
+        <circle cx="250" cy="250" r="110" stroke="rgba(200,149,26,.09)" stroke-width="1"/>
+        <circle cx="250" cy="250" r="55"  stroke="rgba(200,149,26,.12)" stroke-width="1"/>
+        <line x1="250" y1="250" x2="345" y2="145" stroke="#C8951A" stroke-width="1.4" stroke-dasharray="4 3" opacity=".65"/>
+        <line x1="250" y1="250" x2="385" y2="215" stroke="#C8951A" stroke-width="1.4" stroke-dasharray="4 3" opacity=".65"/>
+        <line x1="250" y1="250" x2="375" y2="305" stroke="#2A6BB5" stroke-width="1.4" stroke-dasharray="4 3" opacity=".65"/>
+        <line x1="250" y1="250" x2="318" y2="385" stroke="#C8951A" stroke-width="1.4" stroke-dasharray="4 3" opacity=".65"/>
+        <line x1="250" y1="250" x2="145" y2="368" stroke="#2A6BB5" stroke-width="1.4" stroke-dasharray="4 3" opacity=".65"/>
+        <line x1="250" y1="250" x2="112" y2="285" stroke="#C8951A" stroke-width="1.4" stroke-dasharray="4 3" opacity=".65"/>
+        <line x1="250" y1="250" x2="132" y2="175" stroke="#C8951A" stroke-width="1.4" stroke-dasharray="4 3" opacity=".65"/>
+        <line x1="250" y1="250" x2="192" y2="115" stroke="#2A6BB5" stroke-width="1.4" stroke-dasharray="4 3" opacity=".65"/>
+        <line x1="250" y1="250" x2="420" y2="148" stroke="#C8951A" stroke-width="1.4" stroke-dasharray="4 3" opacity=".65"/>
+        <g fill="rgba(200,149,26,.9)">
+          <circle cx="345" cy="145" r="5"/><text x="357" y="141" fill="rgba(255,255,255,.65)" font-size="9" font-family="monospace">OLB</text>
+          <circle cx="385" cy="215" r="5"/><text x="397" y="211" fill="rgba(255,255,255,.65)" font-size="9" font-family="monospace">CAG</text>
+          <circle cx="420" cy="148" r="5"/><text x="432" y="144" fill="rgba(255,255,255,.65)" font-size="9" font-family="monospace">CTA</text>
+          <circle cx="318" cy="385" r="5"/><text x="328" y="381" fill="rgba(255,255,255,.65)" font-size="9" font-family="monospace">IBZ</text>
+          <circle cx="375" cy="305" r="5"/><text x="385" y="301" fill="rgba(255,255,255,.65)" font-size="9" font-family="monospace">PMI</text>
+        </g>
+        <g fill="rgba(42,107,181,.9)">
+          <circle cx="145" cy="368" r="5"/><text x="94" y="364" fill="rgba(255,255,255,.65)" font-size="9" font-family="monospace">MAH</text>
+          <circle cx="112" cy="285" r="5"/><text x="61" y="281" fill="rgba(255,255,255,.65)" font-size="9" font-family="monospace">MLA</text>
+          <circle cx="132" cy="175" r="5"/><text x="81" y="171" fill="rgba(255,255,255,.65)" font-size="9" font-family="monospace">CFU</text>
+          <circle cx="192" cy="115" r="5"/><text x="141" y="111" fill="rgba(255,255,255,.65)" font-size="9" font-family="monospace">HER</text>
+        </g>
+        <circle cx="250" cy="250" r="20" fill="rgba(200,149,26,.14)" stroke="#C8951A" stroke-width="1.5"/>
+        <circle cx="250" cy="250" r="11" fill="rgba(200,149,26,.18)" stroke="#E8B830" stroke-width="1.8"/>
+        <circle cx="250" cy="250" r="4.5" fill="#E8B830"/>
+        <text x="262" y="238" fill="rgba(255,255,255,.85)" font-size="8.5" font-family="monospace" font-weight="bold">LFKF</text>
+        <circle cx="250" cy="250" r="20" stroke="#C8951A" stroke-width="1" opacity=".4">
+          <animate attributeName="r" values="20;55;20" dur="2.5s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values=".4;0;.4" dur="2.5s" repeatCount="indefinite"/>
+        </circle>
+      </svg>
+    </div>
+    <div class="hub-info reveal-r">
+      <div class="section-tag">Notre hub</div>
+      <h2 class="section-title">Figari Sud <em>Corse</em></h2>
+      <div class="hub-card">
+        <div class="hub-icao">LFKF</div>
+        <div class="hub-name">Aéroport de Figari Sud Corse</div>
+        <div class="hub-coords">41°30'02"N · 009°05'50"E · Alt. 306 ft</div>
+      </div>
+      <p style="color:rgba(255,255,255,.5);font-size:.88rem;line-height:1.8">Au cœur du sud de la Corse, à quelques minutes de Bonifacio, Figari est notre point de départ naturel. Île parmi les îles, la Corse est la base idéale pour rayonner vers la Méditerranée.</p>
+      <div class="route-list">
+        <div class="route-item"><span class="route-code">LFKF</span><span class="route-arr">✈ ──────</span><span class="route-code">LIEO</span><span class="route-time">~35 min</span></div>
+        <div class="route-item"><span class="route-code">LFKF</span><span class="route-arr">✈ ──────</span><span class="route-code">LEIB</span><span class="route-time">~1h05</span></div>
+        <div class="route-item"><span class="route-code">LFKF</span><span class="route-arr">✈ ──────</span><span class="route-code">LMML</span><span class="route-time">~1h30</span></div>
+        <div class="route-item"><span class="route-code">LFKF</span><span class="route-arr">✈ ──────</span><span class="route-code">LGIR</span><span class="route-time">~2h00</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div>
+        <div class="footer-brand">
+          <img src="logo.png" alt="Air Tyrrhenia" class="footer-brand-img"/>
+          <div class="nav-logo-txt"><span class="logo-air">Air</span><span class="logo-name">Tyrrhenia</span></div>
+        </div>
+        <p class="footer-tagline">Compagnie Aérienne Virtuelle sur le réseau IVAO. Hub principal Figari Sud Corse (LFKF). Mer Tyrrhénienne et îles méditerranéennes.</p>
+      </div>
+      <div class="footer-col"><h4>Navigation</h4><a href="index.html">Accueil</a><a href="destinations.html">Destinations</a><a href="compagnie.html">La Compagnie</a><a href="organigramme.html">Staff</a></div>
+      <div class="footer-col"><h4>Membres</h4><a href="pilotes.html">Liste des pilotes</a><a href="reglement.html">Règlement</a><a href="gdpr.html">GDPR</a><a href="compagnie.html#inscription">Rejoindre</a></div>
+      <div class="footer-col"><h4>Réseau</h4><a href="https://www.ivao.aero" target="_blank" rel="noopener">IVAO.aero ↗</a><a href="https://fr.ivao.aero" target="_blank" rel="noopener">IVAO France ↗</a><a href="#">Hub : LFKF</a></div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Air Tyrrhenia — Simulation aérienne uniquement. Tous droits réservés.</p>
+      <div class="footer-badges"><span class="footer-badge">IVAO VA</span><span class="footer-badge">LFKF Hub</span><span class="footer-badge">Corse</span></div>
+    </div>
+  </div>
+</footer>
+<script src="main.js"></script>
+</body>
+</html>
